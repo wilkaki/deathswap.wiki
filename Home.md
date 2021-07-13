@@ -2,6 +2,6 @@ Welcome to the Deathswap Wiki!
 
 Quick Reference:  
 > [Tutorial]()  
-> [Config]()  
+> [Config](https://github.com/wilkaki/deathswap/wiki/Config)  
 > [Strategies]()  
 > [Customisation]()  
